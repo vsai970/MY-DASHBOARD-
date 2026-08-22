@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Class Time Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="starfield"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <h1>🏫 Class Time Table</h1>
+
+    <p id="today"></p>
+
+    <div class="table-container">
+
+        <table id="classTable">
+
+            <tr>
+                <th>Day</th>
+                <th>1<br>09:00 AM - 10:00 AM</th>
+                <th>2<br>10:00 AM - 11:00 AM</th>
+                <th>3<br>11:00 AM - 12:00 PM</th>
+                <th>4<br>12:00 PM - 01:00 PM</th>
+                <th>Lunch Break<br>01:00 PM - 02:00 PM</th>
+                <th>5<br>02:00 PM - 03:00 PM</th>
+                <th>6<br>03:00 PM - 04:00 PM</th>
+                <th>7<br>04:00 PM - 05:00 PM</th>
+            </tr>
+
+            <tr data-day="Mon">
+                <td>MON</td>
+                <td>OS</td>
+                <td>DE&CO</td>
+                <td>M-II</td>
+                <td>DBMS</td>
+                <td rowspan="6" class="lunch">LUNCH BREAK</td>
+                <td>OS</td>
+                <td>DBMS</td>
+                <td>JAVA</td>
+            </tr>
+
+            <tr data-day="Tue">
+                <td>TUE</td>
+                <td>DBMS</td>
+                <td>JAVA</td>
+                <td>DBMS</td>
+                <td>JAVA</td>
+                <td>OS</td>
+                <td>M-II</td>
+                <td>JAVA</td>
+            </tr>
+
+            <tr data-day="Wed">
+                <td>WED</td>
+                <td>JAVA</td>
+                <td>DE&CO</td>
+                <td>DBMS</td>
+                <td>DE&CO</td>
+                <td>JAVA</td>
+                <td>OS</td>
+                <td>DBMS</td>
+            </tr>
+
+            <tr data-day="Thu">
+                <td>THU</td>
+                <td>DBMS</td>
+                <td>OS</td>
+                <td>DECO</td>
+                <td>M-II</td>
+                <td>M-II</td>
+                <td>JAVA</td>
+                <td>OS</td>
+            </tr>
+
+            <tr data-day="Fri">
+                <td>FRI</td>
+                <td>DBMS</td>
+                <td>OS</td>
+                <td>DE&CO</td>
+                <td>OS</td>
+                <td>M-II</td>
+                <td>DECO</td>
+                <td>DBMS</td>
+            </tr>
+
+            <tr data-day="Sat">
+                <td>SAT</td>
+                <td>M-II</td>
+                <td>JAVA</td>
+                <td>DBMS</td>
+                <td>DE&CO</td>
+                <td>JAVA</td>
+                <td>M-II</td>
+                <td>JAVA</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <h2>📚 Subject Information</h2>
+
+    <div class="subject-info">
+        <p><b>AIM-301:</b> Mathematics — D. Nagaraju</p>
+        <p><b>AIM-302:</b> Java Programming — P. Rajesh Kumar</p>
+        <p><b>AIM-303:</b> Operating Systems — G. Naga Rani</p>
+        <p><b>AIM-304:</b> Digital Electronics — P. Venkatesh</p>
+        <p><b>AIM-305:</b> DBMS — C. S. Soniya</p>
+    </div>
+
+    <br>
+
+    <a href="index.html">
+        <button>⬅ Back to Home</button>
+    </a>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

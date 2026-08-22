@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Goals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="starfield"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <h1>🎯 My Goals</h1>
+
+    <div class="goals-form">
+
+        <h2>➕ Add New Goal</h2>
+
+        <input
+            type="text"
+            id="goalInput"
+            placeholder="Enter your goal..."
+        >
+
+        <input
+            type="date"
+            id="goalDate"
+        >
+
+        <select id="goalPriority">
+            <option value="High">🔴 High Priority</option>
+            <option value="Medium">🟡 Medium Priority</option>
+            <option value="Low">🟢 Low Priority</option>
+        </select>
+
+        <button onclick="addGoal()">➕ Add Goal</button>
+
+    </div>
+
+    <h2>🚀 Active Goals</h2>
+    <div id="activeGoals"></div>
+
+    <h2>🏆 Completed Goals</h2>
+    <div id="completedGoals"></div>
+
+    <br>
+
+    <a href="index.html">
+        <button>⬅ Back to Home</button>
+    </a>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

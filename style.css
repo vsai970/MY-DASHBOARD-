@@ -1,0 +1,1450 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: blue;
+}
+
+p {
+    font-size: 18px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 80%;
+    margin: 20px auto;
+}
+
+button {
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    min-width: 1000px;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: blue;
+    color: white;
+}
+
+td {
+    background-color: white;
+}
+
+.today-row td {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+.lunch {
+    font-weight: bold;
+    writing-mode: vertical-rl;
+    text-align: center;
+}
+
+.subject-info {
+    width: 90%;
+    margin: 20px auto;
+    text-align: left;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+.work-form,
+.filter-section {
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.work-form select,
+.work-form input,
+.filter-section select {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.work-card {
+    width: 85%;
+    max-width: 500px;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.work-card h3 {
+    margin-top: 0;
+}
+
+.work-card button {
+    margin-top: 8px;
+    margin-right: 5px;
+}
+
+.completed {
+    opacity: 0.7;
+    text-decoration: line-through;
+}
+.college-section {
+    width: 90%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.college-section input,
+.college-section select {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.data-card {
+    margin-top: 12px;
+    padding: 12px;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align: left;
+}
+/* =========================
+   GLOSSY WATER DROP DESIGN
+========================= */
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(255,255,255,0.45), transparent 20%),
+        radial-gradient(circle at 80% 70%, rgba(255,255,255,0.35), transparent 25%),
+        linear-gradient(135deg, #4facfe, #00f2fe);
+    overflow-x: hidden;
+}
+
+/* Glass effect for sections */
+.work-form,
+.filter-section,
+.work-card,
+.college-section,
+.data-card,
+.subject-info {
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.15),
+        inset 0 1px 1px rgba(255, 255, 255, 0.6);
+}
+
+/* Glossy buttons */
+button {
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.9),
+        rgba(255,255,255,0.35)
+    );
+    color: #123;
+    border: 1px solid rgba(255,255,255,0.7);
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.15),
+        inset 0 2px 3px rgba(255,255,255,0.8);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:active {
+    transform: scale(0.94);
+    box-shadow: inset 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Inputs */
+input,
+select {
+    background: rgba(255,255,255,0.5);
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 12px;
+    outline: none;
+}
+
+/* Floating animation */
+h1 {
+    animation: floatTitle 3s ease-in-out infinite;
+}
+
+@keyframes floatTitle {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* Water drops */
+.water-drop {
+    position: fixed;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.5);
+    box-shadow:
+        inset 3px 3px 8px rgba(255,255,255,0.6),
+        inset -3px -3px 8px rgba(0,80,150,0.15),
+        0 8px 20px rgba(0,0,0,0.12);
+    backdrop-filter: blur(5px);
+    pointer-events: none;
+    animation: floatDrop 8s ease-in-out infinite;
+}
+
+@keyframes floatDrop {
+    0%, 100% {
+        transform: translateY(0) translateX(0);
+    }
+
+    50% {
+        transform: translateY(-25px) translateX(10px);
+    }
+}
+
+.drop1 {
+    width: 70px;
+    height: 70px;
+    top: 10%;
+    left: 5%;
+}
+
+.drop2 {
+    width: 40px;
+    height: 40px;
+    top: 60%;
+    right: 8%;
+    animation-delay: 2s;
+}
+
+.drop3 {
+    width: 100px;
+    height: 100px;
+    bottom: 5%;
+    left: 10%;
+    animation-delay: 4s;
+}
+.home-card {
+    width: 85%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.15),
+        inset 0 1px 1px rgba(255, 255, 255, 0.6);
+}
+/* =========================
+   GOALS PAGE
+========================= */
+
+.goals-form,
+.goal-card {
+    width: 85%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 18px;
+
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.15),
+        inset 0 1px 1px rgba(255, 255, 255, 0.6);
+}
+
+.goals-form input,
+.goals-form select {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+
+    border-radius: 12px;
+    border: none;
+
+    font-size: 16px;
+}
+
+.goal-card {
+    text-align: left;
+}
+
+.goal-card h3 {
+    margin-top: 0;
+}
+
+.completed-goal {
+    opacity: 0.7;
+    text-decoration: line-through;
+}
+/* =========================
+   NOTES PAGE
+========================= */
+
+.notes-form,
+.notes-tools,
+.note-card {
+    width: 85%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 18px;
+
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.15),
+        inset 0 1px 1px rgba(255, 255, 255, 0.6);
+}
+
+.notes-form input,
+.notes-form select,
+.notes-form textarea,
+.notes-tools input,
+.notes-tools select {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.notes-form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.note-card {
+    text-align: left;
+}
+
+.note-card h3 {
+    margin-top: 0;
+}
+
+.note-subject {
+    font-weight: bold;
+}
+
+.note-content {
+    line-height: 1.6;
+    word-wrap: break-word;
+}
+
+.empty-message {
+    padding: 20px;
+}
+/* =========================
+   NOTES ANIMATIONS
+========================= */
+
+/* Note appears smoothly */
+.note-card {
+    animation: noteAppear 0.6s ease-out;
+}
+
+/* Floating effect */
+.note-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.2),
+        inset 0 1px 1px rgba(255, 255, 255, 0.6);
+}
+
+/* Note entrance animation */
+@keyframes noteAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(-5px) scale(1.01);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Button press animation */
+.note-card button:active {
+    transform: scale(0.92);
+}
+
+/* Smooth content animation */
+.note-card h3,
+.note-card p,
+.note-card small {
+    animation: contentFade 0.8s ease-out;
+}
+
+@keyframes contentFade {
+    from {
+        opacity: 0;
+        transform: translateX(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.note-card:active {
+    transform: scale(0.98);
+}
+/* NOTES ANIMATION FIX */
+
+.note-card {
+    animation: noteAppear 0.7s ease-out forwards !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+@keyframes noteAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(40px) scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.note-card:active {
+    transform: scale(0.97);
+  
+}
+/* =========================================
+   NOTES PAGE - GLASS + WATER DROP INTERFACE
+========================================= */
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px 10px;
+
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    background:
+        linear-gradient(135deg, #b8e6ff, #d8c7ff, #ffd6ea);
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   ANIMATED BACKGROUND
+========================================= */
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+
+    filter: blur(50px);
+    opacity: 0.6;
+
+    z-index: -2;
+
+    animation: backgroundFloat 10s infinite ease-in-out;
+}
+
+body::before {
+    top: -100px;
+    left: -100px;
+}
+
+body::after {
+    bottom: -100px;
+    right: -100px;
+
+    animation-delay: -5s;
+}
+
+
+@keyframes backgroundFloat {
+
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(100px, 80px) scale(1.2);
+    }
+
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+}
+
+
+/* =========================================
+   FLOATING WATER DROPS
+========================================= */
+
+.water-drop {
+    position: fixed;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.25);
+
+    border: 1px solid rgba(255, 255, 255, 0.6);
+
+    box-shadow:
+        inset 5px 5px 10px rgba(255, 255, 255, 0.5),
+        inset -5px -5px 10px rgba(0, 0, 0, 0.08),
+        0 10px 30px rgba(255, 255, 255, 0.3);
+
+    backdrop-filter: blur(5px);
+
+    pointer-events: none;
+
+    z-index: -1;
+
+    animation: waterFloat 8s infinite ease-in-out;
+}
+
+
+.drop1 {
+    width: 70px;
+    height: 70px;
+
+    top: 15%;
+    left: 5%;
+}
+
+
+.drop2 {
+    width: 110px;
+    height: 110px;
+
+    top: 50%;
+    right: 5%;
+
+    animation-delay: -3s;
+}
+
+
+.drop3 {
+    width: 45px;
+    height: 45px;
+
+    bottom: 10%;
+    left: 15%;
+
+    animation-delay: -6s;
+}
+
+
+@keyframes waterFloat {
+
+    0%,
+    100% {
+        transform: translateY(0) translateX(0);
+    }
+
+    50% {
+        transform: translateY(-30px) translateX(15px);
+    }
+}
+
+
+/* =========================================
+   PAGE TITLE
+========================================= */
+
+h1 {
+    font-size: 32px;
+
+    margin: 20px auto;
+
+    animation: titleAppear 0.8s ease-out;
+}
+
+
+@keyframes titleAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   GLASS CARDS
+========================================= */
+
+.notes-form,
+.notes-tools,
+.note-card {
+    width: 90%;
+    max-width: 650px;
+
+    margin: 20px auto;
+    padding: 20px;
+
+    box-sizing: border-box;
+
+    background: rgba(255, 255, 255, 0.25);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.6);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.12),
+        inset 0 1px 2px rgba(255, 255, 255, 0.7);
+
+    animation: cardAppear 0.6s ease-out both;
+}
+
+
+@keyframes cardAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* Different animation delays */
+
+.notes-form {
+    animation-delay: 0.1s;
+}
+
+.notes-tools {
+    animation-delay: 0.2s;
+}
+
+.note-card {
+    animation: noteAppear 0.6s ease-out both;
+}
+
+
+/* =========================================
+   NOTE ENTRANCE ANIMATION
+========================================= */
+
+@keyframes noteAppear {
+
+    0% {
+        opacity: 0;
+        transform: translateY(35px) scale(0.94);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateY(-4px) scale(1.01);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* =========================================
+   FORM INPUTS
+========================================= */
+
+.notes-form input,
+.notes-form textarea,
+.notes-form select,
+.notes-tools input,
+.notes-tools select {
+
+    width: 100%;
+
+    padding: 14px;
+    margin: 8px 0;
+
+    box-sizing: border-box;
+
+    border-radius: 15px;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.7);
+
+    background:
+        rgba(255, 255, 255, 0.45);
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+
+.notes-form input:focus,
+.notes-form textarea:focus,
+.notes-form select:focus,
+.notes-tools input:focus,
+.notes-tools select:focus {
+
+    transform: scale(1.02);
+
+    background:
+        rgba(255, 255, 255, 0.75);
+
+    box-shadow:
+        0 0 20px rgba(255, 255, 255, 0.8);
+}
+
+
+.notes-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.notes-form button,
+.note-card button,
+.attachment-box button {
+
+    padding: 12px 18px;
+    margin: 6px;
+
+    border: none;
+    border-radius: 18px;
+
+    background:
+        rgba(255, 255, 255, 0.45);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow:
+        0 6px 15px rgba(0, 0, 0, 0.12);
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.notes-form button:hover,
+.note-card button:hover,
+.attachment-box button:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.18);
+}
+
+
+.notes-form button:active,
+.note-card button:active,
+.attachment-box button:active {
+
+    transform: scale(0.92);
+}
+
+
+/* =========================================
+   NOTE CARDS
+========================================= */
+
+.note-card {
+    text-align: left;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.note-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 80%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255, 255, 255, 0.5),
+            transparent
+        );
+
+    transform: skewX(-20deg);
+
+    transition: left 0.7s ease;
+}
+
+
+.note-card:hover::before {
+    left: 150%;
+}
+
+
+.note-card:hover {
+
+    transform:
+        translateY(-7px)
+        scale(1.01);
+
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.18);
+}
+
+
+.note-card h3 {
+    margin-top: 0;
+}
+
+
+.note-content {
+
+    line-height: 1.6;
+
+    word-break: break-word;
+}
+
+
+.note-subject {
+    font-weight: bold;
+}
+
+
+.note-date {
+    font-size: 13px;
+    opacity: 0.75;
+}
+
+
+/* =========================================
+   ATTACHMENT BOX
+========================================= */
+
+.attachment-box {
+
+    margin: 15px 0;
+    padding: 12px;
+
+    border-radius: 15px;
+
+    background:
+        rgba(255, 255, 255, 0.25);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.5);
+}
+
+
+/* =========================================
+   EMPTY MESSAGE
+========================================= */
+
+.empty-message {
+
+    width: 85%;
+    max-width: 500px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(255, 255, 255, 0.3);
+
+    backdrop-filter: blur(15px);
+
+    animation: cardAppear 0.6s ease-out;
+}
+
+
+/* =========================================
+   MOBILE TOUCH EFFECT
+========================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px 5px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .notes-form,
+    .notes-tools,
+    .note-card {
+        width: 95%;
+        padding: 16px;
+        border-radius: 20px;
+    }
+
+    .note-card:active {
+        transform: scale(0.98);
+    }
+
+    .notes-form button,
+    .note-card button {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+}
+.pointer-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 12px 4px rgba(120, 200, 255, 0.6);
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: width 0.2s, height 0.2s, background 0.2s;
+}
+
+.pointer-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid rgba(120, 200, 255, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+}
+
+.pointer-dot.active {
+  width: 12px;
+  height: 12px;
+  background: rgba(120, 200, 255, 1);
+}
+#login-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.85);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+}
+
+.login-box {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  color: white;
+}
+
+.login-box input {
+  display: block;
+  margin: 15px auto;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 80%;
+}
+
+.login-box button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #4dc9ff;
+  cursor: pointer;
+}
+
+#loginError {
+  color: #ff6b6b;
+  font-size: 13px;
+}
+* {
+  cursor: none;
+}
+
+.zara-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border: 1px solid #000;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s ease, height 0.3s ease,
+              background 0.3s ease, mix-blend-mode 0.3s ease;
+  mix-blend-mode: difference;
+}
+
+.zara-cursor.hover {
+  width: 60px;
+  height: 60px;
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  * { cursor: auto; }
+  .zara-cursor { display: none; }
+}
+
+/* =========================================
+   LOGIN UNLOCK — BURST
+========================================= */
+
+.login-box.bursting {
+    animation: loginBurst 0.6s ease-out forwards;
+}
+
+@keyframes loginBurst {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.15);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(1.7);
+        opacity: 0;
+    }
+}
+
+#login-overlay.bursting {
+    animation: overlayFade 0.65s ease-out forwards;
+}
+
+@keyframes overlayFade {
+    to {
+        opacity: 0;
+    }
+}
+
+.burst-particle {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(120, 200, 255, 0.9);
+    box-shadow: 0 0 12px 4px rgba(120, 200, 255, 0.7);
+    pointer-events: none;
+    z-index: 100000;
+    transform: translate(-50%, -50%);
+    animation: burstFly 0.75s ease-out forwards;
+}
+
+@keyframes burstFly {
+    to {
+        transform: translate(
+            calc(-50% + var(--dx)),
+            calc(-50% + var(--dy))
+        ) scale(0);
+        opacity: 0;
+    }
+}
+
+
+/* =========================================
+   PAGE ENTRANCE — SLIDE IN ON OPEN
+========================================= */
+
+body {
+    animation: pageSlideIn 0.5s ease-out;
+}
+
+@keyframes pageSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* =========================================
+   HOME MENU — BUTTONS FLY IN BY LAYERS
+========================================= */
+
+.buttons a {
+    animation: flyInLayer 0.6s ease-out forwards;
+}
+
+.buttons a {
+    opacity: 0;
+}
+
+.buttons a:nth-child(1) { animation-delay: 0.15s; }
+.buttons a:nth-child(2) { animation-delay: 0.30s; }
+.buttons a:nth-child(3) { animation-delay: 0.45s; }
+.buttons a:nth-child(4) { animation-delay: 0.60s; }
+.buttons a:nth-child(5) { animation-delay: 0.75s; }
+.buttons a:nth-child(6) { animation-delay: 0.90s; }
+
+@keyframes flyInLayer {
+    0% {
+        opacity: 0;
+        transform: translateY(35px) scale(0.9);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(-6px) scale(1.02);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+button {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.15);
+}
+
+
+/* =========================================
+   DARK STARFIELD BACKGROUND
+   (replaces the glossy water-drop theme —
+   this block is last, so it wins the cascade)
+========================================= */
+
+.water-drop {
+    display: none !important;
+}
+
+body {
+    background: radial-gradient(ellipse at top, #101a2b 0%, #05070d 70%, #000000 100%);
+    background-attachment: fixed;
+}
+
+.starfield {
+    position: fixed;
+    inset: 0;
+    z-index: -3;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.starfield::before,
+.starfield::after {
+    content: "";
+    position: absolute;
+    inset: -100px;
+    background-repeat: repeat;
+}
+
+.starfield::before {
+    background-image:
+        radial-gradient(1.4px 1.4px at 20px 30px, #fff, transparent),
+        radial-gradient(1px 1px at 90px 120px, #fff, transparent),
+        radial-gradient(1.2px 1.2px at 160px 60px, #cfe6ff, transparent),
+        radial-gradient(1px 1px at 220px 180px, #fff, transparent),
+        radial-gradient(1.4px 1.4px at 260px 40px, #fff, transparent),
+        radial-gradient(1px 1px at 40px 190px, #fff, transparent),
+        radial-gradient(1px 1px at 300px 220px, #fff, transparent);
+    background-size: 320px 260px;
+    opacity: 0.85;
+    animation: twinkleSmall 4s ease-in-out infinite alternate,
+               driftStars 140s linear infinite;
+}
+
+.starfield::after {
+    background-image:
+        radial-gradient(2px 2px at 60px 80px, #fff, transparent),
+        radial-gradient(2.4px 2.4px at 190px 40px, #cfe6ff, transparent),
+        radial-gradient(2px 2px at 130px 170px, #fff, transparent),
+        radial-gradient(2px 2px at 260px 130px, #fff, transparent),
+        radial-gradient(2.2px 2.2px at 20px 220px, #fff, transparent);
+    background-size: 340px 320px;
+    opacity: 0.55;
+    animation: twinkleBig 6s ease-in-out infinite alternate-reverse,
+               driftStars 220s linear infinite reverse;
+}
+
+@keyframes twinkleSmall {
+    from { opacity: 0.35; }
+    to   { opacity: 1; }
+}
+
+@keyframes twinkleBig {
+    from { opacity: 0.25; }
+    to   { opacity: 0.85; }
+}
+
+@keyframes driftStars {
+    from { transform: translateY(0); }
+    to   { transform: translateY(-400px); }
+}
+
+.shooting-star {
+    position: fixed;
+    top: 15%;
+    left: 70%;
+    width: 3px;
+    height: 3px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 6px 2px rgba(255,255,255,0.8);
+    z-index: -2;
+    opacity: 0;
+    animation: shootAcross 7s linear infinite;
+}
+
+.shooting-star::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 90px;
+    height: 1.5px;
+    background: linear-gradient(90deg, rgba(255,255,255,0.9), transparent);
+    transform: translateY(-50%);
+}
+
+.shooting-star:nth-of-type(2) {
+    top: 35%;
+    left: 25%;
+    animation-delay: 3.2s;
+    animation-duration: 9s;
+}
+
+@keyframes shootAcross {
+    0%          { opacity: 0; transform: translate(0, 0) rotate(215deg); }
+    4%          { opacity: 1; }
+    18%         { opacity: 1; transform: translate(-320px, 320px) rotate(215deg); }
+    20%, 100%   { opacity: 0; transform: translate(-320px, 320px) rotate(215deg); }
+}
+
+/* Dark theme adjustments so the frosted-glass cards still read
+   clearly against the night sky */
+.home-card,
+.work-form,
+.filter-section,
+.work-card,
+.college-section,
+.data-card,
+.subject-info,
+.goals-form,
+.goal-card,
+.notes-form,
+.notes-tools,
+.note-card,
+.table-container,
+.login-box {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    color: #eaf2ff;
+}
+
+h1, h2 {
+    color: #eaf2ff;
+    text-shadow: 0 0 12px rgba(120, 180, 255, 0.5);
+}
+
+p, label, .note-content, .note-subject {
+    color: #dbe6f5;
+}
+
+td {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #eaf2ff;
+}
+
+th {
+    background-color: rgba(80, 140, 255, 0.35);
+}
+/* =========================================
+   BIOMETRIC LOGIN
+========================================= */
+
+.bio-btn {
+    width: 80%;
+    margin: 10px auto 6px;
+    background: linear-gradient(135deg, #4dc9ff, #7a5cff);
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 6px 18px rgba(77, 201, 255, 0.4);
+    animation: bioPulse 2.2s ease-in-out infinite;
+}
+
+@keyframes bioPulse {
+    0%, 100% { box-shadow: 0 6px 18px rgba(77, 201, 255, 0.4); }
+    50%      { box-shadow: 0 6px 26px rgba(122, 92, 255, 0.7); }
+}
+
+.login-divider {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+#bio-setup-banner {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    z-index: 100000;
+
+    width: 88%;
+    max-width: 380px;
+    padding: 16px;
+
+    background: rgba(15, 25, 40, 0.9);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+
+    color: #eaf2ff;
+    text-align: center;
+
+    animation: bannerRise 0.4s ease-out;
+}
+
+#bio-setup-banner button {
+    margin: 8px 6px 0;
+    padding: 10px 16px;
+}
+
+#bioSetupYes {
+    background: linear-gradient(135deg, #4dc9ff, #7a5cff);
+    color: #fff;
+    font-weight: bold;
+}
+
+@keyframes bannerRise {
+    from { opacity: 0; transform: translate(-50%, 20px); }
+    to   { opacity: 1; transform: translate(-50%, 0); }
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Notes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <div class="starfield"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <!-- Page Title -->
+    <h1>📝 My Notes</h1>
+
+
+    <!-- Add Note Form -->
+    <div class="notes-form">
+
+        <h2>✨ Create a Note</h2>
+
+
+        <!-- Subject -->
+        <select id="noteSubject">
+
+            <option value="">
+                📚 Select Subject
+            </option>
+
+            <option value="Mathematics">
+                Mathematics
+            </option>
+
+            <option value="Java Programming">
+                Java Programming
+            </option>
+
+            <option value="Operating Systems">
+                Operating Systems
+            </option>
+
+            <option value="Digital Electronics & CO">
+                Digital Electronics & CO
+            </option>
+
+            <option value="DBMS">
+                DBMS
+            </option>
+
+        </select>
+
+
+        <!-- Note Title -->
+        <input
+            type="text"
+            id="noteTitle"
+            placeholder="📝 Note title..."
+        >
+
+
+        <!-- Note Content -->
+        <textarea
+            id="noteContent"
+            placeholder="✍️ Write your note here..."
+        ></textarea>
+
+
+        <!-- File Attachment -->
+        <input
+            type="file"
+            id="noteFile"
+            accept=".pdf,.txt,.doc,.docx,image/*"
+        >
+
+
+        <!-- Save / Update Button -->
+        <button
+            type="button"
+            id="saveNoteButton"
+            onclick="addNote()"
+        >
+            💾 Save Note
+        </button>
+
+
+        <!-- Cancel Edit Button -->
+        <button
+            type="button"
+            onclick="cancelEdit()"
+        >
+            ❌ Cancel Edit
+        </button>
+
+    </div>
+
+
+    <!-- Search and Filter -->
+    <div class="notes-tools">
+
+        <h2>🔍 Find Your Notes</h2>
+
+
+        <!-- Search -->
+        <input
+            type="text"
+            id="searchNotes"
+            placeholder="🔍 Search by title, subject or content..."
+            oninput="displayNotes()"
+        >
+
+
+        <!-- Filter -->
+        <select
+            id="filterNotes"
+            onchange="displayNotes()"
+        >
+
+            <option value="All">
+                📚 All Subjects
+            </option>
+
+            <option value="Mathematics">
+                Mathematics
+            </option>
+
+            <option value="Java Programming">
+                Java Programming
+            </option>
+
+            <option value="Operating Systems">
+                Operating Systems
+            </option>
+
+            <option value="Digital Electronics & CO">
+                Digital Electronics & CO
+            </option>
+
+            <option value="DBMS">
+                DBMS
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <!-- Saved Notes -->
+    <h2>📚 My Saved Notes</h2>
+
+    <div id="notesList"></div>
+
+
+    <!-- Back Button -->
+    <div class="back-button">
+
+        <a href="index.html">
+
+            <button type="button">
+                🏠 Back to Home
+            </button>
+
+        </a>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="auth.js"></script>
+    <script src="notes.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Works</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="starfield"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <h1>💼 My Works</h1>
+
+    <div class="work-form">
+
+        <h2>➕ Add New Work</h2>
+
+        <select id="subject">
+            <option value="">Select Subject</option>
+            <option>Mathematics</option>
+            <option>Java Programming</option>
+            <option>Operating Systems</option>
+            <option>Digital Electronics & CO</option>
+            <option>DBMS</option>
+        </select>
+
+        <input
+            type="text"
+            id="workInput"
+            placeholder="Enter your work..."
+        >
+
+        <input
+            type="date"
+            id="dueDate"
+        >
+
+        <button onclick="addWork()">➕ Add Work</button>
+
+    </div>
+
+    <div class="filter-section">
+
+        <h2>🔍 Filter Works</h2>
+
+        <select id="filterSubject" onchange="displayWorks()">
+            <option value="All">All Subjects</option>
+            <option>Mathematics</option>
+            <option>Java Programming</option>
+            <option>Operating Systems</option>
+            <option>Digital Electronics & CO</option>
+            <option>DBMS</option>
+        </select>
+
+    </div>
+
+    <h2>⏳ Pending Works</h2>
+
+    <div id="pendingList"></div>
+
+    <h2>✅ Completed Works</h2>
+
+    <div id="completedList"></div>
+
+    <br>
+
+    <a href="index.html">
+        <button>⬅ Back to Home</button>
+    </a>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
